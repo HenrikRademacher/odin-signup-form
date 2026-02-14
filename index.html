@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Example</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="pic-part">
+        <img src="pictures/ahmet-yuksek-dI8WOJMvoD8-unsplash.jpg" alt="A photo of a bookshelf filled with books." class="back-image" width="500px">
+        <img src="pictures/odin-lined.png" alt="Logo of the Odin Project." class="logo-image">
+        <span class="odin-text">ODIN</span>
+        <span class="foto-source">Photo by <strong>Ahmet Yüksek ✪</strong> on <strong>Unsplash</strong></span>
+    </div>
+    <div class="form-part">
+        <div class="introduction">
+            <p>This is an example signup-form! Enter your information below and watch them go nowhere! Also, the login button does nothing.</p>
+            <p>Have fun entering data!</p>
+        </div>
+        <div class="form-area">
+            <p>Enter your information here:</p>
+            <form action="" method="get" id="myForm">
+                <fieldset class="inputpair">
+                    <label for="first-name">FIRST NAME</label>
+                    <input type="text" name="first-name" id="first-name">
+                </fieldset>
+                <fieldset class="inputpair">
+                    <label for="last-name">LAST NAME</label>
+                    <input type="text" name="last-name" id="last-name">
+                </fieldset>
+                <fieldset class="inputpair">
+                    <label for="email">EMAIL</label>
+                    <input type="email" name="email" id="email">
+                </fieldset>
+                <fieldset class="inputpair">
+                    <label for="phone-number">PHONE NUMBER</label>
+                    <input type="tel" name="phone-number" id="phone-number">
+                </fieldset>
+                <fieldset class="inputpair">
+                    <label for="password">PASSWORD</label>
+                    <input type="password" name="password" id="password" required>
+                </fieldset>
+                <fieldset class="inputpair">
+                    <label for="rep-password">CONFIRM PASSWORD</label>
+                    <input type="password" name="rep-password" id="rep-password" required>
+                </fieldset>
+            </form>
+        </div>
+        <button type="submit" form="myForm">Create Account</button>
+        <p>Already have an account? <a href="./index.html">Log in</a></p>
+    </div>
+</body>
+</html>

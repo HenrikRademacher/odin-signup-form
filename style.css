@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: row;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    height: 100vh;
+    background-color: black;
+}
+
+.pic-part, .form-part {
+    height: 80%;
+}
+
+.pic-part {
+    position: relative;
+}
+
+.back-image {
+    height: 100%
+    
+}
+
+.logo-image {
+    color: black;
+    position: absolute;
+    top: 25%;
+    left: 25%;
+    width: 25%;
+}
+
+.odin-text {
+    position:absolute;
+    top: 31%;
+    left: 56%;
+    font-size: 500%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.foto-source {
+    position: absolute;
+    top: 96%;
+    color: white;
+    left: 40%;
+}
+
+.form-part {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    background-color: rgb(235, 235, 235);
+    justify-content: center;
+    padding: 2% 0;
+}
+
+form {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+    width: 80%;
+    margin-bottom: 1em;
+}
+
+.inputpair {
+    width: 48%;
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.introduction {
+    font-size: 2em;
+    padding: 0 4%;
+}
+
+.form-area {
+    background-color: white;
+    width: 100%;
+    margin-bottom: 2em;
+    padding: 0 4%;
+    font-size: 1.3rem;
+    box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;
+}
+
+.form-area > p {
+    font-size: 1.5rem;
+}
+
+button {
+    font-size: 1.2em;
+    width: fit-content;
+    background-color: #596D48;
+    border: none;
+    border-radius: 5px;
+    padding: .5em 2em;
+    color: white;
+    margin-left: 2em;
+}
+
+button + p {
+    margin-left: 2em;
+}
+
+input {
+    width: 80%;
+    border: 1px solid lightgrey;
+    font-size: 1.2rem;
+    border-radius: 3px;
+}
+
+input:invalid {
+    border: 1px solid red;
+}
+
+input:focus {
+    outline: none;
+    border: 1px solid rgb(15, 108, 139);
+    box-shadow: rgba(3, 74, 105, 0.3) 0px 2px 4px 0px, rgba(9, 80, 110, 0.3) 0px 2px 16px 0px;
+}
